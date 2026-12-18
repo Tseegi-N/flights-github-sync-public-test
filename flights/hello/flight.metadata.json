@@ -1,0 +1,6 @@
+{
+  "name": "hello_public",
+  "max_runtime_sec": 60,
+  "config": {},
+  "secret_names": []
+}
